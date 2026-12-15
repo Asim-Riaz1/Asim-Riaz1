@@ -20,8 +20,8 @@
 I'm a Computer Systems Engineering student at the University of Engineering & Technology, Peshawar, focused primarily on software development.
 
 - Interested in software development, problem-solving, and building practical applications.
-- Completed a C++ Developer Internship focused on Data Structures and Algorithms.
-- Exploring web development, backend technologies, databases, and systems programming.
+- C++ Developer Intern at AppSpot Software Solutions (July–August 2025), focused on Data Structures and Algorithms.
+- Exploring web development, mobile app development, backend technologies, databases, and systems programming.
 
 ## Technical Skills
 
@@ -31,6 +31,7 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
   <a href="https://en.cppreference.com/w/c/language"><img src="https://skillicons.dev/icons?i=c" height="48" alt="C"></a>
   <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++"></a>
   <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"></a>
+  <a href="https://dart.dev/"><img src="https://skillicons.dev/icons?i=dart" height="48" alt="Dart"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript"></a>
   <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" height="48" alt="Bash"></a>
   <a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab" height="48" alt="MATLAB"></a>
@@ -44,6 +45,13 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS"></a>
   <a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" height="48" alt="Flask"></a>
+</p>
+
+### Mobile App Development
+
+<p>
+  <a href="https://flutter.dev/"><img src="https://skillicons.dev/icons?i=flutter" height="48" alt="Flutter"></a>
+  <a href="https://dart.dev/"><img src="https://skillicons.dev/icons?i=dart" height="48" alt="Dart"></a>
 </p>
 
 ### Databases
