@@ -27,9 +27,15 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
 - Exploring web development, mobile app development, backend technologies, databases, and systems programming.
 - Send a message at [asimriaz994@gmail.com](mailto:asimriaz994@gmail.com)
 
+## Current Focus
+
+- Strengthening Flutter and Dart fundamentals.
+- Learning to build cross-platform mobile applications.
+- Exploring API integration and database-backed applications.
+
 ## Technical Skills
 
-### Programming Languages
+### Programming & Scripting Languages
 
 <p>
   <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" height="48" alt="C"></a>
