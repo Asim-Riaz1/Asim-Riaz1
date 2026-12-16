@@ -32,8 +32,8 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
 ### Programming Languages
 
 <p>
-  <a href="https://en.cppreference.com/w/c/language"><img src="https://skillicons.dev/icons?i=c" height="48" alt="C"></a>
-  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++"></a>
+  <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" height="48" alt="C"></a>
+  <a href="https://en.cppreference.com/w/cpp"><img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++"></a>
   <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript"></a>
   <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" height="48" alt="Bash"></a>
@@ -70,8 +70,14 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
   <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="48" alt="Visual Studio Code"></a>
   <a href="https://www.jetbrains.com/clion/"><img src="https://skillicons.dev/icons?i=clion" height="48" alt="CLion"></a>
   <a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" height="48" alt="Android Studio"></a>
+</p>
+
+### Operating Systems
+
+<p>
   <a href="https://www.microsoft.com/windows"><img src="https://skillicons.dev/icons?i=windows" height="48" alt="Windows"></a>
   <a href="https://ubuntu.com/"><img src="https://skillicons.dev/icons?i=ubuntu" height="48" alt="Ubuntu Linux"></a>
+  <a href="https://www.kernel.org/"><img src="https://skillicons.dev/icons?i=linux" height="48" alt="Linux"></a>
 </p>
 
 ### Hardware & Engineering
