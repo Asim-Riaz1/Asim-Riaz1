@@ -4,6 +4,13 @@
 
 ### Software Developer | Computer Systems Engineering Student
 
+<a href="https://www.linkedin.com/in/asimriaz1/">
+  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+</a>
+<a href="https://github.com/Asim-Riaz1">
+  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
+</a>
+
 </div>
 
 ---
@@ -15,50 +22,65 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
 - Interested in software development, problem-solving, and building practical applications.
 - C++ Developer Intern at AppSpot Software Solutions (July–August 2025), focused on Data Structures and Algorithms.
 - Exploring web development, mobile app development, backend technologies, databases, and systems programming.
-- Send a message at [asimriaz994@gmail.com](mailto:asimriaz994@gmail.com)
 
-## Connect with me:
+## Technical Skills
 
-<table>
-  <tr>
-    <td align="center" width="80" height="80"><a href="https://www.linkedin.com/in/asimriaz1/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/linkedin/linkedin-original.svg" alt="LinkedIn" title="LinkedIn" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://github.com/Asim-Riaz1" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/github/github-original.svg" alt="GitHub" title="GitHub" width="40" height="40"></a></td>
-  </tr>
-</table>
+### Programming Languages
 
-## Languages and Tools:
+<p>
+  <a href="https://en.cppreference.com/w/c/language"><img src="https://skillicons.dev/icons?i=c" height="48" alt="C"></a>
+  <a href="https://isocpp.org/"><img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++"></a>
+  <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"></a>
+  <a href="https://dart.dev/"><img src="https://skillicons.dev/icons?i=dart" height="48" alt="Dart"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript"></a>
+  <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" height="48" alt="Bash"></a>
+  <a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab" height="48" alt="MATLAB"></a>
+  <a href="https://www.iso.org/standard/76583.html"><img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square" height="24" alt="SQL"></a>
+  <a href="https://www.intel.com/content/www/us/en/developer/articles/technical/intel-sdm.html"><img src="https://img.shields.io/badge/Assembly-555555?style=flat-square" height="24" alt="Assembly"></a>
+</p>
 
-<table>
-  <tr>
-    <td align="center" width="80" height="80"><a href="https://en.cppreference.com/w/c/language" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/c/c-original.svg" alt="C" title="C" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://isocpp.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/cplusplus/cplusplus-original.svg" alt="C++" title="C++" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://www.python.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/python/python-original.svg" alt="Python" title="Python" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/javascript/javascript-original.svg" alt="JavaScript" title="JavaScript" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://dart.dev/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/dart/dart-original.svg" alt="Dart" title="Dart" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/bash/bash-original.svg" alt="Bash" title="Bash" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://www.mathworks.com/products/matlab.html" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/matlab/matlab-original.svg" alt="MATLAB" title="MATLAB" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://developer.mozilla.org/en-US/docs/Web/HTML" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/html5/html5-original.svg" alt="HTML5" title="HTML5" width="40" height="40"></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="80" height="80"><a href="https://developer.mozilla.org/en-US/docs/Web/CSS" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/css3/css3-original.svg" alt="CSS3" title="CSS3" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://flask.palletsprojects.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/flask/flask-original.svg" alt="Flask" title="Flask" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://flutter.dev/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/flutter/flutter-original.svg" alt="Flutter" title="Flutter" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://www.postgresql.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" title="PostgreSQL" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://www.mysql.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/mysql/mysql-original.svg" alt="MySQL" title="MySQL" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://www.sqlite.org/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/sqlite/sqlite-original.svg" alt="SQLite" title="SQLite" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://www.microsoft.com/sql-server" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/microsoftsqlserver/microsoftsqlserver-original.svg" alt="Microsoft SQL Server" title="Microsoft SQL Server" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://git-scm.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/git/git-original.svg" alt="Git" title="Git" width="40" height="40"></a></td>
-  </tr>
-  <tr>
-    <td align="center" width="80" height="80"><a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/vscode/vscode-original.svg" alt="VS Code" title="VS Code" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://www.jetbrains.com/clion/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/clion/clion-original.svg" alt="CLion" title="CLion" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://developer.android.com/studio" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/androidstudio/androidstudio-original.svg" alt="Android Studio" title="Android Studio" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://www.microsoft.com/windows" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/windows8/windows8-original.svg" alt="Windows" title="Windows" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://ubuntu.com/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu" title="Ubuntu" width="40" height="40"></a></td>
-    <td align="center" width="80" height="80"><a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"><img src="https://cdn.jsdelivr.net/npm/devicon@2.18.0/icons/arduino/arduino-original.svg" alt="Arduino" title="Arduino" width="40" height="40"></a></td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
+### Web Development
 
-Also familiar with: SQL, Assembly, Dev-C++, Proteus, Simulink
+<p>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML"></a>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS"></a>
+  <a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" height="48" alt="Flask"></a>
+</p>
+
+### Mobile App Development
+
+<p>
+  <a href="https://flutter.dev/"><img src="https://skillicons.dev/icons?i=flutter" height="48" alt="Flutter"></a>
+  <a href="https://dart.dev/"><img src="https://skillicons.dev/icons?i=dart" height="48" alt="Dart"></a>
+</p>
+
+### Databases
+
+<p>
+  <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL"></a>
+  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL"></a>
+  <a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" height="48" alt="SQLite"></a>
+  <a href="https://learn.microsoft.com/en-us/sql/"><img src="https://img.shields.io/badge/SQL_Server-CC2927?style=flat-square&logo=microsoftsqlserver&logoColor=white" height="24" alt="Microsoft SQL Server"></a>
+</p>
+
+### Developer Tools & Platforms
+
+<p>
+  <a href="https://git-scm.com/"><img src="https://skillicons.dev/icons?i=git" height="48" alt="Git"></a>
+  <a href="https://github.com/"><img src="https://skillicons.dev/icons?i=github" height="48" alt="GitHub"></a>
+  <a href="https://code.visualstudio.com/"><img src="https://skillicons.dev/icons?i=vscode" height="48" alt="Visual Studio Code"></a>
+  <a href="https://www.jetbrains.com/clion/"><img src="https://skillicons.dev/icons?i=clion" height="48" alt="CLion"></a>
+  <a href="https://developer.android.com/studio"><img src="https://skillicons.dev/icons?i=androidstudio" height="48" alt="Android Studio"></a>
+  <a href="https://www.bloodshed.net/"><img src="https://img.shields.io/badge/Dev--C%2B%2B-00599C?style=flat-square&logo=cplusplus&logoColor=white" height="24" alt="Dev-C++"></a>
+  <a href="https://www.microsoft.com/windows"><img src="https://skillicons.dev/icons?i=windows" height="48" alt="Windows"></a>
+  <a href="https://ubuntu.com/"><img src="https://skillicons.dev/icons?i=ubuntu" height="48" alt="Ubuntu Linux"></a>
+</p>
+
+### Hardware & Engineering
+
+<p>
+  <a href="https://www.arduino.cc/"><img src="https://skillicons.dev/icons?i=arduino" height="48" alt="Arduino"></a>
+  <a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab" height="48" alt="MATLAB"></a>
+  <a href="https://www.labcenter.com/"><img src="https://img.shields.io/badge/Proteus-245A8D?style=flat-square" height="24" alt="Proteus"></a>
+  <a href="https://www.mathworks.com/products/simulink.html"><img src="https://img.shields.io/badge/Simulink-FF6F00?style=flat-square&logo=mathworks&logoColor=white" height="24" alt="Simulink"></a>
+</p>
