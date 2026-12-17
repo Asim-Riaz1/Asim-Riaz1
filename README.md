@@ -32,12 +32,6 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
 - Learning to build cross-platform mobile applications.
 - Exploring API integration and database-backed applications.
 
-## GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asim-Riaz1&layout=compact&hide_border=true" alt="Top Languages">
-</p>
-
 ## Technical Skills
 
 ### Programming & Scripting Languages
@@ -46,7 +40,6 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
   <a href="https://en.cppreference.com/w/c"><img src="https://skillicons.dev/icons?i=c" height="48" alt="C"></a>
   <a href="https://en.cppreference.com/w/cpp"><img src="https://skillicons.dev/icons?i=cpp" height="48" alt="C++"></a>
   <a href="https://www.python.org/"><img src="https://skillicons.dev/icons?i=python" height="48" alt="Python"></a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript"></a>
   <a href="https://www.gnu.org/software/bash/"><img src="https://skillicons.dev/icons?i=bash" height="48" alt="Bash"></a>
 </p>
 
@@ -65,17 +58,8 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
 <p>
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://skillicons.dev/icons?i=html" height="48" alt="HTML"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://skillicons.dev/icons?i=css" height="48" alt="CSS"></a>
-  <a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" height="48" alt="Flask"></a>
   <a href="https://flutter.dev/"><img src="https://skillicons.dev/icons?i=flutter" height="48" alt="Flutter"></a>
   <a href="https://dart.dev/"><img src="https://skillicons.dev/icons?i=dart" height="48" alt="Dart"></a>
-</p>
-
-### Databases
-
-<p>
-  <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL"></a>
-  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL"></a>
-  <a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" height="48" alt="SQLite"></a>
 </p>
 
 ### Systems & Hardware
@@ -88,6 +72,14 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
   <a href="https://www.mathworks.com/products/matlab.html"><img src="https://skillicons.dev/icons?i=matlab" height="48" alt="MATLAB"></a>
 </p>
 
-### Also Familiar With
+### Familiar With
+
+<p>
+  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://skillicons.dev/icons?i=js" height="48" alt="JavaScript"></a>
+  <a href="https://flask.palletsprojects.com/"><img src="https://skillicons.dev/icons?i=flask" height="48" alt="Flask"></a>
+  <a href="https://www.postgresql.org/"><img src="https://skillicons.dev/icons?i=postgres" height="48" alt="PostgreSQL"></a>
+  <a href="https://www.mysql.com/"><img src="https://skillicons.dev/icons?i=mysql" height="48" alt="MySQL"></a>
+  <a href="https://www.sqlite.org/"><img src="https://skillicons.dev/icons?i=sqlite" height="48" alt="SQLite"></a>
+</p>
 
 SQL, Microsoft SQL Server, Assembly, Proteus, Simulink
