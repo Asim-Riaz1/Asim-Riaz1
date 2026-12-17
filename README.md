@@ -7,10 +7,11 @@
 #### Connect With Me
 
 <a href="https://www.linkedin.com/in/asimriaz1/">
-  <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
+  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" height="44" alt="LinkedIn">
 </a>
+&nbsp;&nbsp;&nbsp;
 <a href="mailto:asimriaz994@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
+  <img src="https://cdn.simpleicons.org/gmail/EA4335" height="44" alt="Email">
 </a>
 
 </div>
@@ -34,12 +35,12 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
 
 ## Technical Skills
 
-### Programming & Scripting Languages
+### Programming Languages
 
 <p>
   <a href="https://en.cppreference.com/w/c"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" height="48" alt="C"></a>
   <a href="https://en.cppreference.com/w/cpp"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" height="48" alt="C++"></a>
-  <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="48" alt="Python"></a>
+  <a href="https://dart.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" height="48" alt="Dart"></a>
   <a href="https://www.gnu.org/software/bash/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" height="48" alt="Bash"></a>
 </p>
 
@@ -62,7 +63,6 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
   <a href="https://developer.mozilla.org/en-US/docs/Web/HTML"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" height="48" alt="HTML"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/CSS"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" height="48" alt="CSS"></a>
   <a href="https://flutter.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/flutter/flutter-original.svg" height="48" alt="Flutter"></a>
-  <a href="https://dart.dev/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/dart/dart-original.svg" height="48" alt="Dart"></a>
 </p>
 
 ### Systems & Hardware
@@ -78,6 +78,7 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
 ### Familiar With
 
 <p>
+  <a href="https://www.python.org/"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="48" alt="Python"></a>
   <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" height="48" alt="JavaScript"></a>
   <a href="https://flask.palletsprojects.com/"><picture>
       <source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/flask/white">
