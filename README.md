@@ -9,9 +9,6 @@
 <a href="https://www.linkedin.com/in/asimriaz1/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
-<a href="https://github.com/Asim-Riaz1">
-  <img src="https://img.shields.io/badge/GitHub-Profile-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub">
-</a>
 <a href="mailto:asimriaz994@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email">
 </a>
@@ -34,6 +31,12 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
 - Strengthening Flutter and Dart fundamentals.
 - Learning to build cross-platform mobile applications.
 - Exploring API integration and database-backed applications.
+
+## GitHub
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asim-Riaz1&layout=compact&hide_border=true" alt="Top Languages">
+</p>
 
 ## Technical Skills
 
@@ -88,9 +91,3 @@ I'm a Computer Systems Engineering student at the University of Engineering & Te
 ### Also Familiar With
 
 SQL, Microsoft SQL Server, Assembly, Proteus, Simulink
-
-## GitHub
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Asim-Riaz1&layout=compact&hide_border=true" alt="Top Languages">
-</p>
