@@ -7,7 +7,7 @@
 #### Connect With Me
 
 <a href="https://www.linkedin.com/in/asimriaz1/">
-  <img src="https://cdn.simpleicons.org/linkedin/0A66C2" height="44" alt="LinkedIn">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linkedin/linkedin-original.svg" height="44" alt="LinkedIn">
 </a>
 &nbsp;&nbsp;&nbsp;
 <a href="mailto:asimriaz994@gmail.com">
