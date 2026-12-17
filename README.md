@@ -4,6 +4,20 @@
 
 ### Software Developer | Computer Systems Engineering Student
 
+## Connect with me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/asimriaz1/" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" width="40" height="40" alt="LinkedIn">
+  </a>
+  <a href="https://github.com/Asim-Riaz1" target="_blank">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" width="40" height="40" alt="GitHub">
+  </a>
+  <a href="mailto:asimriaz994@gmail.com">
+    <img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/gmail.svg" width="40" height="40" alt="Email">
+  </a>
+</p>
+
 <a href="https://www.linkedin.com/in/asimriaz1/">
   <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
 </a>
