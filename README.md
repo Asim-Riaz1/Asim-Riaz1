@@ -29,7 +29,7 @@ During my C++ internship at AppSpot Software Solutions (July–August 2025), I f
 - **[Dart Task Manager](https://github.com/Asim-Riaz1/dart-task-manager-console)** · A command-line app that keeps each user's tasks and completion status separate.
 - **[Bank Account Management](https://github.com/Asim-Riaz1/Bank-Account-Management-System)** · A C++ console simulation that checks PINs and saves account records between sessions.
 
-I'm looking for software development internships and international exchange opportunities. [Email me](mailto:asimriaz994@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/asimriaz1/).
+I'm looking for software development internships and international opportunities. [Email me](mailto:asimriaz994@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/asimriaz1/).
 
 ## Technical Skills
 
