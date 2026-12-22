@@ -17,21 +17,19 @@
 </div>
 
 ---
+## Software development at UET Peshawar
 
-## About Me
+I study Computer Systems Engineering at the University of Engineering & Technology, Peshawar. I work with C++ and Dart, and I'm learning how Flutter apps communicate with APIs and databases.
 
-I'm a Computer Systems Engineering student at the University of Engineering & Technology, Peshawar, focused primarily on software development.
+During my C++ internship at AppSpot Software Solutions (July–August 2025), I focused on data structures and algorithms.
 
-- I enjoy solving problems and building practical software, from low-level C/C++ to cross-platform mobile apps.
-- C++ Developer Intern at AppSpot Software Solutions (July–August 2025), focused on Data Structures and Algorithms.
-- Exploring web development, mobile app development, backend technologies, databases, and systems programming.
-- Open to internships and entry-level software development opportunities.
+## Selected projects
 
-## Current Focus
+- **[CyberGuard](https://github.com/Asim-Riaz1/cyberguard_demo)** · An academic demo that takes a suspicious URL from a reporter's phone to an analyst's review queue. It uses Flutter, FastAPI and PostgreSQL. URL checks run on the text without opening the link.
+- **[Dart Task Manager](https://github.com/Asim-Riaz1/dart-task-manager-console)** · A command-line app that keeps each user's tasks and completion status separate.
+- **[Bank Account Management](https://github.com/Asim-Riaz1/Bank-Account-Management-System)** · A C++ console simulation that checks PINs and saves account records between sessions.
 
-- Strengthening Flutter and Dart fundamentals.
-- Learning to build cross-platform mobile applications.
-- Exploring API integration and database-backed applications.
+I'm looking for software development internships and international exchange opportunities. [Email me](mailto:asimriaz994@gmail.com) or [connect on LinkedIn](https://www.linkedin.com/in/asimriaz1/).
 
 ## Technical Skills
 
